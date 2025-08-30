@@ -1,0 +1,638 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    margin-left: 50px;
+    position: fixed;
+    background-color: rgba(12, 12, 51, 0.308);
+color: white;
+}
+.heading{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-family: arial;
+}
+.heading img{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+}
+ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+li{
+    cursor: pointer;
+    font-family: arial;
+
+}
+header button{
+    width: 80px;
+    margin-right: 20px;
+    height: 40px;
+    border-radius: 5px;
+}
+.fater{
+    color: white;
+    background-color: blue;
+    border: none;
+    cursor: pointer;
+}
+.dood{
+    color: blue;
+    border-color: blue;
+    cursor: pointer;
+}
+header input{
+    height: 40px;
+    border-radius: 10px;
+    width: 150px;
+}
+.section-1{
+    background: linear-gradient(to left,rgb(12, 12, 78),rgba(255, 255, 255, 0.562)),url(people.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+height: 400px;
+}
+.section-1 h1{
+font-family: arial;
+padding-top: 100px;
+margin-left: 30px;
+}
+.section-1 p{
+    font-family: arial;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.section-1 button{
+    display: inline;
+    height: 30px;
+margin-top: 20px;
+    margin-left: 30px; 
+}
+.buttoner{
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 150px;
+}
+.sub-button{
+    cursor: pointer;
+    background-color: white;
+     border: none;
+    border-radius: 5px;
+    color: rgb(27, 13, 226);
+    width: 200px;
+}
+.cooker{
+    color: black;
+    font-weight: bold;
+    font-family: arial;
+    margin-top: 100px;
+
+}
+.scak {
+    color: black;
+    background-color: rgba(0, 0, 255, 0.199);
+    font-size: 15px;
+    margin-top: 120px;
+
+}
+/* section 2 */
+
+.section-2 h2{
+font-family: arial;
+text-align: center;
+margin-top: 50px;
+}
+.texter {
+    text-align: center;
+    font-family: arial;
+    margin-top: 30px;
+}
+.sub-section main{
+    display: flex;
+    gap: 70px;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: 120px;
+}
+
+.aura div{
+   background-color: rgb(217, 216, 224); 
+   height: 200px;
+   border-radius: 20px;
+
+}
+.aura img{
+    width: 50px;
+    background-color: rgb(7, 7, 54);
+    border-radius: 10px;
+    margin-left: 60px;
+    margin-top: 20px;
+}
+.aura h3{
+    font-family: arial;
+    margin-top: 10px;
+    text-align: center;
+}
+.aura p{
+    font-family: arial;
+    width: 200px;
+    margin-top: 20px;
+    text-align: center;
+}
+.audi div{
+    background-color: rgb(228, 228, 228);
+    height: 200px;
+    border-radius: 20px;
+}
+.audi img{
+    width: 50px;
+    background-color: rgb(7, 7, 54);
+    border-radius: 10px;
+    margin-left: 60px; 
+    margin-top: 20px;
+}
+.audi h3{
+      font-family: arial;
+      margin-top: 10px;
+    text-align: center;
+}
+.audi p{
+   font-family: arial;
+    width: 200px;
+    margin-top: 20px;
+    text-align: center;  
+}
+/* section3 */
+.sub-section-3{
+    display: flex;
+    gap: 70px;
+    margin-left: 50px;
+}
+.section-3 h2{
+font-family: arial;
+margin-top: 50px;
+text-align: center;
+}
+.section-3 p{
+    font-family: arial;
+    margin-top: 20px;
+    text-align: center;
+}
+.voo h2{
+text-align: center;
+font-family: arial;
+}
+.voo p{
+    text-align: center;
+    font-family: arial;
+}
+.cooler{
+    margin-top: 50px;
+}
+.cooler img{
+    border-radius: 10px;
+    width: 400px;
+    margin-left: 60px;
+}
+.cooler h3{
+    font-family: arial;
+    margin-top: 20px;
+    margin-left: 60px;
+}
+.cooler p{
+    font-family: arial;
+    margin-top: 20px;
+    margin-left:30px ;
+}
+.soaker{
+    margin-top: 30px;
+}
+.soaker img{
+      border-radius: 10px;
+    width: 400px;
+    margin-left: 60px;
+}
+.soaker h3{
+     font-family: arial;
+    margin-top: 20px;
+    margin-left: 60px; 
+
+}
+.soaker p{
+     font-family: arial;
+    margin-top: 20px;
+    margin-left:30px ;
+
+}
+.easer h2{
+    font-family: arial;
+}
+.koller{
+margin-top: 30px;
+
+}
+.koller p{
+    font-family: arial;
+}
+.koller h3{
+    font-family: arial;
+    margin-top: 10px;
+}
+.koller h4{
+    font-family: arial;
+    margin-top: 10px;
+    font-weight: lighter;
+}
+.koller img{
+    background-color: orange;
+}
+.coller{
+    margin-top: 30px;
+}
+.coller p{
+    font-family: arial;
+}
+.coller h3{
+     font-family: arial;
+    margin-top: 10px;
+    width: 300px;
+}
+.coller img{
+    background-color: brown;
+}
+.zoller{
+    margin-top: 50px;
+}
+.zoller h3{
+    font-family: arial;
+}
+.zoller h4{
+    font-family: arial;
+    font-weight: lighter;
+}
+.zoller img{
+    background-color: blue;
+}
+.aoller{
+    margin-top: 50px;
+}
+.aoller img{
+    background-color: blueviolet;
+}
+.aoller h2{
+    font-family: arial;
+    font-size: 20px;
+}
+.aoller p{
+    font-family: arial;
+}
+.dete{
+
+}
+.rater main{
+    display: flex;
+    gap: 100px;
+    align-items: center; 
+    margin-top: 30px; 
+    background-color: rgb(217, 192, 240);
+
+}
+.rater h3{
+    font-family: arial;
+    margin-top: 20px;
+
+}
+.room{
+    align-items: center;
+}
+.kolo main{
+  display: flex;
+    gap: 100px;
+    align-items: center; 
+    margin-top: 30px; 
+    background-color: rgb(169, 229, 240);
+
+}
+.section-4 main{
+display: flex;
+gap: 50px;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: 100px;
+}
+.section-4 h2{
+    font-family: arial;
+text-align: center;
+margin-top: 50px;
+}
+.texted{
+   text-align: center;
+    font-family: arial;
+    margin-top: 30px;   
+}
+.ojar div{
+background-color: rgb(217, 216, 224); 
+   height: 250px;
+   border-radius: 20px;
+}
+.ojar img{
+     width: 50px;
+    background-color: rgb(7, 7, 54);
+    border-radius: 10px;
+    margin-left: 100px;
+    align-items: center;
+    margin-top: 20px;
+}
+.ojar h2{
+    font-family: arial;
+      margin-top: 10px;
+    text-align: center;
+}
+.ojar p{
+    font-family: arial;
+    width: 250px;
+    margin-top: 20px;
+    text-align: center;
+}
+.ojar button{
+    margin-left: 50px;
+    margin-top: 30px;
+    height: 20px;
+    width: 120px;
+    color: blue;
+    border: none;
+    background-color: rgba(255, 247, 237, 0.925);
+border-radius: 10px;
+cursor: pointer;
+}
+.ogar div{
+    background-color: rgb(217, 216, 224); 
+   height: 250px;
+   border-radius: 20px;
+}
+
+.ogar img{
+     width: 50px;
+    background-color: rgb(7, 7, 54);
+    border-radius: 10px;
+    margin-left: 100px;
+    align-items: center;
+    margin-top: 20px;
+}
+.ogar h2{
+      font-family: arial;
+      margin-top: 10px;
+    text-align: center;
+}
+.ogar p{
+    font-family: arial;
+    width: 250px;
+    margin-top: 20px;
+    text-align: center;
+}
+.ogar button{
+     margin-left: 50px;
+    margin-top: 30px;
+    height: 20px;
+    width: 120px;
+    color: blue;
+    border: none;
+    background-color: rgba(255, 247, 237, 0.925);
+border-radius: 10px;
+cursor: pointer;
+/* footer */
+}.footer-1{
+    display: flex;
+background:linear-gradient(to right,black,rgb(84, 146, 228));
+    gap: 30px;
+    height: 300px;
+    margin-top: 50px;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeInUp 5s ease-in forwards;
+}
+@keyframes fadeInUp {
+    to{
+        opacity: 5;
+        transform: translateX(0);
+    }
+}
+.sub-footer{
+    margin-top: 20px;
+    margin-left: 60px;
+}
+.sub-footer h2{
+    font-family: arial;
+    color: white;
+    font-size: 20px;
+}
+.spanner{
+    color: orangered;
+}
+.sub-footer p{
+    font-family: arial;
+    width: 400px;
+    color: white;
+    font-size: 12px;
+    margin-top: 30px;
+}
+.sub-footer h3{
+    color: white;
+    font-family: arial;
+
+}
+.cooker{
+    margin-top: 20px;
+}
+.cooker h2{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+}
+.cooker p{
+color: white;
+font-family: arial;
+margin-top: 20px;
+font-size: 12px;
+}
+.cooker h3{
+    color: white;
+    font-family: arial;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.under{
+   display: block; 
+   margin-top: 20px;
+}
+.under h2{
+    color: white;
+    font-family: monospace;
+    font-size: 30px;
+}
+.emailer{
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+}
+.under button{
+    cursor: pointer;
+    background-color: orangered;
+    color: white;
+    border: none;
+    margin-top: 20px;
+}
+.follower p{
+ color: white;
+ font-family: arial;
+ font-weight: bold;
+}
+.follower{
+    margin-top: 20px;
+}
+/* Responsiveness */
+/* Mobile L-425px max-width */
+@media (max-width: 425px){
+ul{
+    display: none;
+}
+header{
+    width: 450px;
+    margin-left: 0px;
+    gap: 10px;
+}
+.dood{
+    margin-right: 70px;
+}
+header input {
+    display: none;
+    height: 20px;
+    width: 100px;
+}
+header button{
+    width: 100px;
+height: 40px;}
+.heading img{
+    height: 30px;
+    width: 30px;
+}
+.heading div{
+    font-size: 10px;
+}
+.section-1 h1{
+    margin-left: 10px;
+}
+.section-1 p{
+    margin-left: 10px;
+}
+.section-1 button{
+    margin-left: 10px;
+}
+.scak{
+    margin-top: 10px;
+}
+.sub-section main{
+    display: block;
+    margin-top: 50px;
+    margin-left: 10px;
+}
+.aura div{
+  margin-top: 20px;
+}
+.aura img{
+    margin-left: 160px;
+}
+.aura p{
+    margin-left: 80px;
+}
+.audi div{
+    margin-top: 20px;
+}
+.audi img{
+    margin-left: 160px;
+}
+.audi p{
+    margin-left: 80px;
+}
+.sub-section-3{
+    display: block;
+    margin-left: 10px;
+}
+.cooler img{
+    margin-left: 0px;
+}
+.cooler h3{
+    margin-left: 30px;
+}
+.soaker img {
+    margin-left: 10px;
+}
+.easer{
+    margin-left: 10px;
+}
+.dete{
+    margin-left: 10px;
+}
+.section-4 main{
+    display: block;
+    margin-left: 10px;
+}
+.ojar div{
+    margin-top: 20px;
+}
+.ojar img{
+
+margin-left: 160px;
+}
+.ojar p{
+    margin-left: 70px;
+}
+.ojar button{
+    margin-left: 120px;
+
+}
+.ogar div{
+    margin-top: 20px;
+}
+.ogar img{
+    margin-left: 160px;
+}
+.ogar p{
+    margin-left: 70px;
+}
+.ogar button{
+    margin-left: 120px;
+}
+.footer-1{
+    display: block;
+    height: 700px;
+}
+.sub-footer{
+    margin-left: 10px;
+}
+.section-3 p{
+    margin-left: 10px;
+}
+.cooker{
+    margin-left: 10px;
+}
+.under{
+    margin-left: 10px;
+}
+.follower{
+    margin-left: 10px;
+}
+}
